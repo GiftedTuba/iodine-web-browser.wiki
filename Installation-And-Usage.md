@@ -1,0 +1,4 @@
+# Installation And Usage
+_Note: This only works if you are using a linux based operating system such as Ubuntu, Linux Mint, Debian, Fedora, Arch and more. We are trying to add support for Mac and Windows users, but as of now they are uncompatible with these methods._
+
+In order to use Iodine, you need to do a few things. First of which is that after you download/build the project from source, you MUST put the folder created out of it into a seperate folder in your home directory called "Applications". If you don't do this, you won't be able to use the special terminal shortcut. After you do this, run the install.sh script from your terminal, and now next time you open your terminal, you can simply type "iodine" and it will work! Currently Iodine is trying to get better support for adding an application shortcut but as of now this is not supported.
